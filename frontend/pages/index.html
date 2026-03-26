@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html class="light" lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <title>Dhurandhar Hotel | Home</title>
+  <link href="https://fonts.googleapis.com" rel="preconnect"/>
+  <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;700&amp;family=Noto+Serif:ital,wght@0,300;0,400;0,700;1,300&amp;display=swap" rel="stylesheet"/>
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "on-secondary-container": "#794e2e",
+            "primary-container": "#2d4b37",
+            "primary-fixed-dim": "#adcfb4",
+            "on-primary-fixed-variant": "#2f4d39",
+            "tertiary-fixed-dim": "#d7c3b0",
+            "surface-bright": "#fbf9f4",
+            "tertiary": "#382c1f",
+            "outline-variant": "#c2c8c0",
+            "on-tertiary-fixed-variant": "#524436",
+            "on-error": "#ffffff",
+            "primary": "#163422",
+            "on-surface": "#1b1c19",
+            "on-primary-container": "#99baa1",
+            "secondary-container": "#fdc39a",
+            "surface-tint": "#466550",
+            "on-primary": "#ffffff",
+            "on-surface-variant": "#424843",
+            "surface-container-lowest": "#ffffff",
+            "inverse-on-surface": "#f2f1ec",
+            "on-tertiary": "#ffffff",
+            "surface-container-low": "#f5f3ee",
+            "on-tertiary-fixed": "#241a0e",
+            "tertiary-fixed": "#f4dfcb",
+            "secondary-fixed": "#ffdcc5",
+            "tertiary-container": "#504234",
+            "error": "#ba1a1a",
+            "on-secondary-fixed": "#301400",
+            "surface-variant": "#e4e2dd",
+            "inverse-primary": "#adcfb4",
+            "surface-container-high": "#eae8e3",
+            "error-container": "#ffdad6",
+            "background": "#fbf9f4",
+            "surface": "#fbf9f4",
+            "on-error-container": "#93000a",
+            "primary-fixed": "#c8ebd0",
+            "outline": "#727972",
+            "inverse-surface": "#30312e",
+            "surface-container": "#f0eee9",
+            "surface-container-highest": "#e4e2dd",
+            "on-secondary-fixed-variant": "#653d1e",
+            "surface-dim": "#dbdad5",
+            "on-primary-fixed": "#022110",
+            "on-background": "#1b1c19",
+            "on-tertiary-container": "#c2af9c",
+            "secondary-fixed-dim": "#f4bb92",
+            "on-secondary": "#ffffff",
+            "secondary": "#805533"
+          },
+          fontFamily: {
+            "headline": ["Noto Serif"],
+            "body": ["Manrope"],
+            "label": ["Manrope"]
+          },
+          borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+        },
+      },
+    }
+  </script>
+  <style>
+    .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
+    body { min-height: max(884px, 100dvh); }
+  </style>
+</head>
+<body class="bg-background text-on-background font-body leading-relaxed">
+  <!-- TopAppBar -->
+  <header class="fixed top-0 w-full z-50 bg-[#fbf9f4]/95 backdrop-blur-md border-b border-outline/10">
+    <div class="flex justify-between items-center px-6 md:px-12 py-5 max-w-full mx-auto">
+      <!-- Left: Logo -->
+      <div class="flex-shrink-0">
+        <a href="/" class="text-xl md:text-2xl font-serif italic text-primary font-semibold">Dhurandhar Hotel</a>
+      </div>
+      
+      <!-- Center: Navigation (Desktop only) -->
+      <nav class="hidden md:flex gap-8 items-center flex-grow justify-center">
+        <a class="text-primary font-sans text-xs tracking-widest uppercase font-semibold border-b-2 border-primary pb-1" href="/">Home</a>
+        <a class="text-on-surface-variant font-sans text-xs tracking-widest uppercase hover:text-primary transition-colors duration-200" href="menu.html">Menu</a>
+        <a class="text-on-surface-variant font-sans text-xs tracking-widest uppercase hover:text-primary transition-colors duration-200" href="reservations.html">Reservations</a>
+        <a class="text-on-surface-variant font-sans text-xs tracking-widest uppercase hover:text-primary transition-colors duration-200" href="contact.html">Contact</a>
+      </nav>
+      
+      <!-- Right: Reserve Button & Mobile Menu -->
+      <div class="flex items-center gap-4">
+        <button class="bg-primary text-on-primary px-4 md:px-6 py-2 rounded-lg font-sans text-xs tracking-widest font-semibold uppercase hover:bg-primary/90 transition-colors active:scale-95" onclick="window.location.href='reservations.html'">Reserve</button>
+        
+        <!-- Mobile Menu Toggle -->
+        <button id="mobile-menu-btn" class="md:hidden text-primary p-2 hover:bg-primary/10 rounded-lg transition-colors">
+          <span class="material-symbols-outlined text-2xl">menu</span>
+        </button>
+      </div>
+    </div>
+    
+    <!-- Mobile Navigation Menu -->
+    <nav id="mobile-nav" class="hidden md:hidden bg-surface-container-low border-t border-outline/10">
+      <div class="px-6 py-4 space-y-3">
+        <a class="block text-primary font-sans text-sm tracking-widest uppercase font-semibold py-2" href="/">Home</a>
+        <a class="block text-on-surface-variant font-sans text-sm tracking-widest uppercase hover:text-primary transition-colors py-2" href="menu.html">Menu</a>
+        <a class="block text-on-surface-variant font-sans text-sm tracking-widest uppercase hover:text-primary transition-colors py-2" href="reservations.html">Reservations</a>
+        <a class="block text-on-surface-variant font-sans text-sm tracking-widest uppercase hover:text-primary transition-colors py-2" href="contact.html">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="pt-24">
+    <!-- Hero Section -->
+    <section class="relative min-h-[795px] flex items-center px-8 md:px-16 overflow-hidden">
+      <div class="grid grid-cols-1 md:grid-cols-12 gap-8 items-center w-full">
+        <div class="md:col-span-5 z-10 space-y-8">
+          <div class="space-y-2">
+            <span class="font-sans text-[0.75rem] uppercase tracking-[0.2em] text-secondary">Est. 2024</span>
+            <h2 class="font-headline text-5xl md:text-7xl font-light leading-tight text-primary">
+              Artistry <br/>on <span class="italic">Every Plate.</span>
+            </h2>
+          </div>
+          <p class="text-on-surface-variant max-w-md text-lg leading-relaxed">
+            An immersive culinary journey where seasonal ingredients meet refined technique, served in an atmosphere of quiet luxury.
+          </p>
+          <div class="flex items-center gap-6">
+            <button class="bg-primary text-on-primary px-8 py-4 rounded-lg font-sans text-sm tracking-widest font-bold uppercase transition-transform active:scale-[0.98]" onclick="window.location.href='reservations.html'">
+              Reserve a Table
+            </button>
+            <a class="group flex items-center gap-2 font-sans text-sm tracking-widest uppercase font-bold text-primary" href="menu.html">
+              View Menu
+              <span class="material-symbols-outlined transition-transform group-hover:translate-x-1">arrow_forward</span>
+            </a>
+          </div>
+        </div>
+        <div class="md:col-span-7 relative h-[530px] md:h-[707px] -mr-8 md:-mr-16">
+          <div class="absolute inset-0 bg-surface-container-low rounded-l-3xl overflow-hidden shadow-2xl">
+            <img alt="Luxury dining" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAsNNwxUeiY-aO-PTG7R1e0oL3-9S-IcUd96TZoNbNJW-XeEr_v0NaJzMdPoBn_4O15NwBLAaZf-Rfa5OopvksGYEqD6AbpkRuU4ZZJOBDl3SdjO3oKk391OSnHpsYQWnhaB1oJS6ii0k2Ye5W1f7oWl3eZNlXyrI5Ajuq6AJC0A1DYVeCsuFPQmaBrDJxs5DIFBZ3Qhk0Iv6Fb5pGF0RYEW2YmLX5G2q1b_K5fiVyHRUIvTl7ZU23Q3Y6GYks4clFZOw_4FGGTKBA"/>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="py-32 px-8 md:px-16 bg-surface-container-lowest">
+      <div class="max-w-6xl mx-auto flex flex-col md:flex-row gap-20 items-center">
+        <div class="w-full md:w-1/2 relative">
+          <div class="aspect-[4/5] bg-surface-container rounded-lg overflow-hidden shadow-sm">
+            <img alt="Chef at work" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAoFZL1WHLMSdSUMERTuc9wOnz2uu9JPuSkOaugFgmPHH_Rt_MfyPTEipKmj7aZM1I5hDW6i7_t1JDyRJ1kV79LQL_LNw6YaUKU95-IrGRI_-GxQR_0EUcCfjBjdMujCDidkuMWxmCMQjLOIOjoeCRCUncJ9LFgvX4KnjasHm907YEhYZZ1zxQ0IjuTFE6j29Eipl6WrrLDxd9Po_kVGMHVTEgzMwXX04Ma1pOIKCij-kAg2Qk4Jq8PA98c8G4nlAkEuXBN3kR0ffM"/>
+          </div>
+        </div>
+        <div class="w-full md:w-1/2 space-y-8">
+          <span class="font-sans text-[0.75rem] uppercase tracking-widest text-secondary font-bold">The Vision</span>
+          <h2 class="font-headline text-4xl md:text-5xl text-primary leading-tight">Small Gatherings, <br/>Grand Experiences.</h2>
+          <p class="text-on-surface-variant leading-relaxed text-lg">
+            Founded on the belief that dining should be a ritual, not a transaction. At Dhurandhar Hotel, we deliberately limit our seating to ensure every guest receives our undivided attention and the perfect expression of our culinary philosophy.
+          </p>
+          <button class="bg-primary text-on-primary px-10 py-4 rounded-lg font-sans text-xs tracking-widest font-bold uppercase active:scale-95 transition-all" onclick="window.location.href='contact.html'">
+            Learn More
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="py-24 px-8 md:px-16 bg-primary text-on-primary">
+      <div class="max-w-3xl mx-auto text-center space-y-8">
+        <h2 class="font-headline text-4xl italic">Join the Table</h2>
+        <p class="opacity-80 font-sans text-lg">Sign up for early access to seasonal menu reveals and private events.</p>
+        <form id="newsletter-form" class="flex flex-col md:flex-row gap-4 max-w-lg mx-auto">
+          <input id="newsletter-email" class="flex-grow bg-white/10 border-none rounded-lg px-6 py-4 placeholder:text-white/40 focus:ring-1 focus:ring-white/30 text-white transition-all" placeholder="Your Email Address" type="email" required/>
+          <button type="submit" class="bg-surface text-primary px-8 py-4 rounded-lg font-sans text-xs tracking-widest font-bold uppercase hover:bg-surface-variant transition-colors">Subscribe</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-[#f5f3ee] w-full border-t-0">
+    <div class="flex flex-col md:flex-row justify-between items-center px-12 py-16 w-full">
+      <div class="mb-8 md:mb-0">
+        <h3 class="text-xl font-serif text-[#163422]">Dhurandhar Hotel</h3>
+      </div>
+      <nav class="flex flex-wrap justify-center gap-8 mb-8 md:mb-0">
+        <a class="text-[#163422] font-bold font-sans text-[0.75rem] uppercase tracking-widest hover:underline decoration-1 underline-offset-4 transition-all" href="/">Home</a>
+        <a class="text-[#424843] font-sans text-[0.75rem] uppercase tracking-widest hover:underline decoration-1 underline-offset-4 transition-all" href="menu.html">Menu</a>
+        <a class="text-[#424843] font-sans text-[0.75rem] uppercase tracking-widest hover:underline decoration-1 underline-offset-4 transition-all" href="reservations.html">Reservations</a>
+        <a class="text-[#424843] font-sans text-[0.75rem] uppercase tracking-widest hover:underline decoration-1 underline-offset-4 transition-all" href="contact.html">Contact</a>
+        <a class="text-[#424843] font-sans text-[0.75rem] uppercase tracking-widest hover:underline decoration-1 underline-offset-4 transition-all" href="login.html">Login</a>
+      </nav>
+      <div class="flex gap-6">
+        <span class="material-symbols-outlined text-primary cursor-pointer hover:opacity-60 transition-opacity">public</span>
+        <span class="material-symbols-outlined text-primary cursor-pointer hover:opacity-60 transition-opacity">mail</span>
+      </div>
+    </div>
+    <div class="px-12 pb-12 text-center md:text-left">
+      <p class="text-[0.75rem] text-[#424843] uppercase tracking-widest opacity-60">© 2024 Dhurandhar Hotel. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="../assets/js/api.js"></script>
+  <script src="../assets/js/utils.js"></script>
+  <script>
+    // Mobile menu toggle
+    const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+    const mobileNav = document.getElementById('mobile-nav');
+    
+    if (mobileMenuBtn) {
+      mobileMenuBtn.addEventListener('click', () => {
+        mobileNav.classList.toggle('hidden');
+      });
+      
+      // Close menu when a link is clicked
+      const mobileLinks = mobileNav.querySelectorAll('a');
+      mobileLinks.forEach(link => {
+        link.addEventListener('click', () => {
+          mobileNav.classList.add('hidden');
+        });
+      });
+    }
+
+    document.getElementById('newsletter-form').addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const email = document.getElementById('newsletter-email').value;
+      try {
+        await api.subscribeNewsletter(email);
+        showNotification('Successfully subscribed to newsletter!', 'success');
+        document.getElementById('newsletter-form').reset();
+      } catch (error) {
+        showNotification('Failed to subscribe. Please try again.', 'error');
+      }
+    });
+  </script>
+</body>
+</html>

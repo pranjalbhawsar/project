@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html class="light" lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <title>Dhurandhar Hotel | Contact</title>
+  <link href="https://fonts.googleapis.com" rel="preconnect"/>
+  <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,300;0,400;0,700;1,300&amp;family=Manrope:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "on-secondary-container": "#794e2e", "primary-container": "#2d4b37",
+            "primary": "#163422", "on-surface": "#1b1c19", "on-surface-variant": "#424843",
+            "surface": "#fbf9f4", "surface-container-low": "#f5f3ee",
+            "secondary": "#805533", "on-primary": "#ffffff"
+          },
+          fontFamily: {
+            "headline": ["Noto Serif"],
+            "body": ["Manrope"],
+            "label": ["Manrope"]
+          },
+          borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+        },
+      },
+    }
+  </script>
+  <style>
+    .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24; }
+    body { min-height: max(884px, 100dvh); }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-sans">
+  <!-- Header -->
+  <header class="fixed top-0 w-full z-50 bg-[#fbf9f4]/80 backdrop-blur-md">
+    <nav class="flex justify-between items-center px-8 py-6 max-w-full mx-auto">
+      <div class="flex items-center gap-4">
+        <span class="material-symbols-outlined text-[#163422] cursor-pointer">menu</span>
+        <span class="text-2xl font-serif italic text-[#163422]">Dhurandhar Hotel</span>
+      </div>
+      <div class="hidden md:flex items-center gap-8">
+        <a class="text-[#424843] font-sans text-xs tracking-widest uppercase hover:text-[#163422]" href="index.html">Home</a>
+        <a class="text-[#424843] font-sans text-xs tracking-widest uppercase hover:text-[#163422]" href="menu.html">Menu</a>
+        <a class="text-[#424843] font-sans text-xs tracking-widest uppercase hover:text-[#163422]" href="reservations.html">Reservations</a>
+        <a class="text-[#163422] border-b-2 border-[#163422] pb-1 font-sans text-xs tracking-widest uppercase" href="contact.html">Contact</a>
+      </div>
+      <button class="bg-primary text-on-primary px-6 py-2 rounded-md font-sans text-xs tracking-widest uppercase" onclick="window.location.href='reservations.html'">RESERVE</button>
+    </nav>
+  </header>
+
+  <main class="pt-32 pb-24">
+    <!-- Hero -->
+    <section class="px-8 md:px-24 mb-24 overflow-hidden">
+      <div class="relative">
+        <h1 class="font-headline text-6xl md:text-8xl font-light tracking-tight text-primary leading-none mb-4">Find Us</h1>
+        <p class="font-headline italic text-2xl text-on-surface-variant max-w-xl">Where organic architecture meets culinary precision.</p>
+      </div>
+    </section>
+
+    <!-- Main Content -->
+    <section class="px-8 md:px-24 grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+      <!-- Left: Info -->
+      <div class="lg:col-span-7 space-y-12">
+        <!-- Map -->
+        <div class="relative w-full aspect-video rounded-xl overflow-hidden bg-surface-container-low group">
+          <img alt="Location Map" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAphwraVQL46T4TXVLUSs2ojZa8H91kA-w3S7ppBNBD8OQEt9BuXR6Q2QnTtBd5PyxSz6kNDKkikGuOB0SspP3hZyXWFIPtGTy36HoA__O58UwDjwP7PzJsuuh-FmS1r9Hp14a4OKDTG47NAkECDRmkl5g5xfqAsHsADNK3xE6d2ayRRVlatICdCQTDvMsadkVmuzPnqTWUQh_HaTiHuxuq2Koe3-kRDzECCcLN135EFmu8mHXFWQvCn7VxyDG8sSpY1Nq_G1Lnsac"/>
+          <div class="absolute inset-0 bg-primary/10 mix-blend-multiply"></div>
+          <div class="absolute bottom-6 left-6 bg-surface/80 p-4 rounded-lg shadow-sm">
+            <p class="font-label text-[0.65rem] uppercase tracking-widest text-on-surface-variant mb-1">Our Location</p>
+            <p class="font-body text-sm font-medium">37.7749° N, 122.4194° W</p>
+          </div>
+        </div>
+
+        <!-- Info Grid -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+          <div class="p-8 bg-surface-container-low rounded-xl">
+            <span class="material-symbols-outlined text-primary mb-4">location_on</span>
+            <h3 class="font-label text-xs uppercase tracking-widest text-on-surface-variant mb-4">The Address</h3>
+            <address class="not-italic font-headline text-xl text-primary leading-relaxed">
+              482 Verdant Avenue<br/>
+              Garden District<br/>
+              San Francisco, CA 94103
+            </address>
+          </div>
+          <div class="p-8 bg-surface rounded-xl shadow-sm">
+            <span class="material-symbols-outlined text-primary mb-4">call</span>
+            <h3 class="font-label text-xs uppercase tracking-widest text-on-surface-variant mb-4">Direct Lines</h3>
+            <p class="font-headline text-xl text-primary mb-2">+1 (415) 555-0128</p>
+            <p class="font-body text-on-surface-variant text-sm">Reservations & Events</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right: Form -->
+      <div class="lg:col-span-5 space-y-12">
+        <!-- Operating Hours -->
+        <div class="p-10 border border-outline-variant/20 rounded-xl bg-surface-container-low">
+          <h3 class="font-label text-xs uppercase tracking-widest text-on-surface-variant mb-8">Service Hours</h3>
+          <div class="space-y-6">
+            <div class="flex justify-between items-end border-b border-outline-variant/10 pb-2">
+              <span class="font-headline text-lg text-primary">Dinner</span>
+              <span class="font-body text-on-surface-variant">Tue — Sun | 18:00 - 22:30</span>
+            </div>
+            <div class="pt-4 italic font-body text-sm text-on-surface-variant/80">
+              * Kitchen closes 30 minutes prior to service end.
+            </div>
+          </div>
+        </div>
+
+        <!-- Contact Form -->
+        <div class="space-y-8">
+          <div>
+            <h3 class="font-headline text-3xl text-primary mb-2">Inquiries</h3>
+            <p class="font-body text-on-surface-variant">For private events, media inquiries, or general questions.</p>
+          </div>
+          <form id="contact-form" class="space-y-6">
+            <div class="grid grid-cols-2 gap-4">
+              <div class="space-y-2">
+                <label class="font-label text-[0.65rem] uppercase tracking-widest text-on-surface-variant px-1">Full Name</label>
+                <input class="w-full bg-surface-container-low border-none rounded-lg focus:ring-primary/20 transition-all p-4 font-body text-sm" name="name" placeholder="Your Name" type="text" required/>
+              </div>
+              <div class="space-y-2">
+                <label class="font-label text-[0.65rem] uppercase tracking-widest text-on-surface-variant px-1">Email</label>
+                <input class="w-full bg-surface-container-low border-none rounded-lg focus:ring-primary/20 transition-all p-4 font-body text-sm" name="email" placeholder="you@example.com" type="email" required/>
+              </div>
+            </div>
+            <div class="space-y-2">
+              <label class="font-label text-[0.65rem] uppercase tracking-widest text-on-surface-variant px-1">Inquiry Type</label>
+              <select class="w-full bg-surface-container-low border-none rounded-lg focus:ring-primary/20 transition-all p-4 font-body text-sm appearance-none" name="inquiry_type" required>
+                <option value="">Select type</option>
+                <option value="general">General Inquiry</option>
+                <option value="private_dining">Private Dining (8+ Guests)</option>
+                <option value="press">Press & Media</option>
+                <option value="careers">Careers</option>
+                <option value="feedback">Feedback</option>
+              </select>
+            </div>
+            <div class="space-y-2">
+              <label class="font-label text-[0.65rem] uppercase tracking-widest text-on-surface-variant px-1">Message</label>
+              <textarea class="w-full bg-surface-container-low border-none rounded-lg focus:ring-primary/20 transition-all p-4 font-body text-sm" name="message" placeholder="Your message..." rows="4" required></textarea>
+            </div>
+            <button class="w-full bg-primary text-on-primary py-5 rounded-lg font-sans text-xs tracking-[0.2em] uppercase active:scale-[0.98] transition-all" type="submit">
+              Send Message
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="w-full bg-[#f5f3ee]">
+    <div class="flex flex-col md:flex-row justify-between items-center px-12 py-16 w-full">
+      <div class="mb-8 md:mb-0">
+        <span class="text-xl font-serif text-[#163422]">Dhurandhar Hotel</span>
+      </div>
+      <div class="flex flex-wrap justify-center gap-8 mb-8 md:mb-0">
+        <a class="text-[#424843] font-sans text-[0.75rem] uppercase tracking-widest hover:underline" href="index.html">Home</a>
+        <a class="text-[#424843] font-sans text-[0.75rem] uppercase tracking-widest hover:underline" href="menu.html">Menu</a>
+        <a class="text-[#424843] font-sans text-[0.75rem] uppercase tracking-widest hover:underline" href="reservations.html">Reservations</a>
+        <a class="text-[#163422] font-bold font-sans text-[0.75rem] uppercase tracking-widest" href="contact.html">Contact</a>
+        <a class="text-[#424843] font-sans text-[0.75rem] uppercase tracking-widest hover:underline" href="login.html">Login</a>
+      </div>
+      <div class="text-[#424843] font-sans text-[0.6rem] uppercase tracking-widest opacity-60">
+        © 2024 Dhurandhar Hotel. All rights reserved.
+      </div>
+    </div>
+  </footer>
+
+  <script src="../assets/js/api.js"></script>
+  <script src="../assets/js/utils.js"></script>
+  <script>
+    document.getElementById('contact-form').addEventListener('submit', async (e) => {
+      e.preventDefault();
+      showLoadingSpinner();
+
+      try {
+        const formData = new FormData(e.target);
+        const inquiryData = {
+          name: formData.get('name'),
+          email: formData.get('email'),
+          inquiry_type: formData.get('inquiry_type'),
+          message: formData.get('message'),
+        };
+
+        await api.submitContactInquiry(inquiryData);
+        hideLoadingSpinner();
+
+        showNotification('Thank you! We've received your message and will get back to you soon.', 'success');
+        document.getElementById('contact-form').reset();
+
+        setTimeout(() => {
+          window.location.href = 'index.html';
+        }, 2000);
+      } catch (error) {
+        hideLoadingSpinner();
+        showNotification(error.message || 'Failed to send message', 'error');
+      }
+    });
+  </script>
+</body>
+</html>

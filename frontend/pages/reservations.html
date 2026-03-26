@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html class="light" lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <title>Dhurandhar Hotel | Reservations</title>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,300;0,400;0,700;1,300&amp;family=Manrope:wght@300;400;500;700&amp;display=swap" rel="stylesheet"/>
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "on-secondary-container": "#794e2e", "primary-container": "#2d4b37",
+            "primary": "#163422", "on-surface": "#1b1c19", "on-surface-variant": "#424843",
+            "surface": "#fbf9f4", "surface-container-low": "#f5f3ee", "surface-container-lowest": "#ffffff",
+            "secondary": "#805533", "on-primary": "#ffffff", "outline": "#727972"
+          },
+          fontFamily: {
+            "headline": ["Noto Serif"],
+            "body": ["Manrope"],
+            "label": ["Manrope"]
+          },
+          borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+        },
+      },
+    }
+  </script>
+  <style>
+    body { min-height: max(884px, 100dvh); }
+  </style>
+</head>
+<body class="bg-surface font-body text-on-surface">
+  <!-- Header -->
+  <header class="fixed top-0 w-full z-50 bg-[#fbf9f4]/80 backdrop-blur-md">
+    <nav class="flex justify-between items-center px-8 py-6 max-w-full mx-auto">
+      <a href="index.html" class="text-2xl font-serif italic text-[#163422]">Dhurandhar Hotel</a>
+      <div class="hidden md:flex items-center gap-8">
+        <a class="text-[#424843] font-sans text-xs tracking-widest uppercase hover:text-[#163422]" href="index.html">Home</a>
+        <a class="text-[#424843] font-sans text-xs tracking-widest uppercase hover:text-[#163422]" href="menu.html">Menu</a>
+        <a class="text-[#163422] border-b-2 border-[#163422] pb-1 font-sans text-xs tracking-widest uppercase" href="reservations.html">Reservations</a>
+        <a class="text-[#424843] font-sans text-xs tracking-widest uppercase hover:text-[#163422]" href="contact.html">Contact</a>
+      </div>
+      <button class="bg-primary text-on-primary px-6 py-2 rounded-md font-sans text-xs tracking-widest uppercase">RESERVE</button>
+    </nav>
+  </header>
+
+  <main class="pt-24 min-h-screen">
+    <!-- Hero -->
+    <section class="relative h-[353px] overflow-hidden">
+      <div class="absolute inset-0">
+        <img alt="Restaurant" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDPNpnmTCLuHvsI3t2fzDS3WkQK8YMbLogk24J07Rrcr9fudkEYxlASWULbCvUoeYx8whHFO7p_FPcKbPhLOp2zrmZxrXRcz6HJ9_U5u2LpQgDddZJYNRJV3b2Iprwo68CxXltguoyNvyZyehbsf6xCEYW4HzyOIRPzCk5oZ84Zb20UZn4SGiJQ-IW_LWTVJ9VgBO4C9oXY0NpUYXZBgRZ1xnEpT8EMdVl6IcILtxyIYvLHvzW7onXZ2NVR5w1NcJUTzkxHW_GGHDQ"/>
+        <div class="absolute inset-0 bg-primary/20 backdrop-brightness-75"></div>
+      </div>
+      <div class="relative h-full flex flex-col justify-center items-center text-center px-4">
+        <h1 class="font-headline text-5xl md:text-6xl text-on-primary font-light tracking-tight mb-4">Securing Your Seat</h1>
+        <p class="font-body text-on-primary/90 text-lg max-w-xl">Join us for an evening of seasonal storytelling through flavor. Your table awaits.</p>
+      </div>
+    </section>
+
+    <!-- Reservation Form -->
+    <section class="max-w-6xl mx-auto px-6 -mt-20 relative z-10 pb-24">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-0 bg-surface-container-lowest shadow-2xl rounded-xl overflow-hidden">
+        <!-- Left Column -->
+        <div class="lg:col-span-5 bg-primary-container p-12 text-on-primary flex flex-col justify-between relative overflow-hidden">
+          <div class="relative z-10">
+            <h2 class="font-headline text-3xl mb-8 leading-tight text-white">The Evening's <br/><span class="italic">Atmosphere</span></h2>
+            <ul class="space-y-6">
+              <li class="flex items-start gap-4">
+                <span class="material-symbols-outlined mt-1">restaurant</span>
+                <div>
+                  <p class="font-bold text-white uppercase text-xs tracking-widest mb-1">Seasonal Menu</p>
+                  <p class="text-sm opacity-80">Our chefs prepare dishes based on seasonal ingredients.</p>
+                </div>
+              </li>
+              <li class="flex items-start gap-4">
+                <span class="material-symbols-outlined mt-1">schedule</span>
+                <div>
+                  <p class="font-bold text-white uppercase text-xs tracking-widest mb-1">Dining Window</p>
+                  <p class="text-sm opacity-80">Allow 2.5 hours for the full culinary journey.</p>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Right Column: Form -->
+        <div class="lg:col-span-7 p-12 md:p-16">
+          <form id="reservation-form" class="space-y-10">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-10">
+              <!-- Name -->
+              <div class="flex flex-col gap-2">
+                <label class="font-label text-[10px] uppercase tracking-[0.2em] text-on-surface-variant font-bold">Full Name</label>
+                <input class="bg-surface-container-low border-none rounded-md px-4 py-4 focus:ring-1 focus:ring-primary/30" name="name" placeholder="Your Name" required type="text"/>
+              </div>
+              <!-- Email -->
+              <div class="flex flex-col gap-2">
+                <label class="font-label text-[10px] uppercase tracking-[0.2em] text-on-surface-variant font-bold">Email Address</label>
+                <input class="bg-surface-container-low border-none rounded-md px-4 py-4 focus:ring-1 focus:ring-primary/30" name="email" placeholder="you@example.com" required type="email"/>
+              </div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+              <!-- Party Size -->
+              <div class="flex flex-col gap-2">
+                <label class="font-label text-[10px] uppercase tracking-[0.2em] text-on-surface-variant font-bold">Party Size</label>
+                <select class="bg-surface-container-low border-none rounded-md px-4 py-4 focus:ring-1 focus:ring-primary/30" name="party_size" required>
+                  <option value="">Select party size</option>
+                  <option value="2">2 Guests</option>
+                  <option value="3">3 Guests</option>
+                  <option value="4">4 Guests</option>
+                  <option value="5">5 Guests</option>
+                  <option value="6">6 Guests</option>
+                </select>
+              </div>
+              <!-- Date -->
+              <div class="flex flex-col gap-2">
+                <label class="font-label text-[10px] uppercase tracking-[0.2em] text-on-surface-variant font-bold">Preferred Date</label>
+                <input class="bg-surface-container-low border-none rounded-md px-4 py-4 focus:ring-1 focus:ring-primary/30" id="reservation-date" name="date" required type="date"/>
+              </div>
+              <!-- Time -->
+              <div class="flex flex-col gap-2">
+                <label class="font-label text-[10px] uppercase tracking-[0.2em] text-on-surface-variant font-bold">Time Slot</label>
+                <select class="bg-surface-container-low border-none rounded-md px-4 py-4 focus:ring-1 focus:ring-primary/30" id="availability-select" name="time" required>
+                  <option value="">Check availability first</option>
+                </select>
+              </div>
+            </div>
+
+            <!-- Special Requests -->
+            <div class="flex flex-col gap-2">
+              <label class="font-label text-[10px] uppercase tracking-[0.2em] text-on-surface-variant font-bold">Dietary Notes or Special Requests</label>
+              <textarea class="bg-surface-container-low border-none rounded-md px-4 py-4 focus:ring-1 focus:ring-primary/30 resize-none" name="special_requests" placeholder="Allergies, anniversaries, or preferences..." rows="3"></textarea>
+            </div>
+
+            <div class="pt-6">
+              <button class="w-full bg-primary text-on-primary py-5 rounded-md font-sans font-bold text-xs tracking-[0.3em] uppercase transition-all active:scale-[0.98]" type="submit">
+                Confirm Reservation
+              </button>
+              <p class="text-center mt-6 text-[10px] text-on-surface-variant uppercase tracking-widest">
+                Cancellation policy applies within 24 hours of your booking.
+              </p>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="w-full bg-[#f5f3ee]">
+    <div class="flex flex-col md:flex-row justify-between items-center px-12 py-16 w-full">
+      <div class="mb-8 md:mb-0">
+        <span class="text-xl font-serif text-[#163422]">Dhurandhar Hotel</span>
+      </div>
+      <div class="flex flex-wrap justify-center gap-8 mb-8 md:mb-0">
+        <a class="text-[#424843] font-sans text-[0.75rem] uppercase tracking-widest hover:underline" href="index.html">Home</a>
+        <a class="text-[#424843] font-sans text-[0.75rem] uppercase tracking-widest hover:underline" href="menu.html">Menu</a>
+        <a class="text-[#163422] font-bold font-sans text-[0.75rem] uppercase tracking-widest" href="reservations.html">Reservations</a>
+        <a class="text-[#424843] font-sans text-[0.75rem] uppercase tracking-widest hover:underline" href="contact.html">Contact</a>
+        <a class="text-[#424843] font-sans text-[0.75rem] uppercase tracking-widest hover:underline" href="login.html">Login</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../assets/js/api.js"></script>
+  <script src="../assets/js/utils.js"></script>
+  <script>
+    // Set minimum date to tomorrow
+    document.getElementById('reservation-date').min = getMinReservationDate();
+
+    // Check availability when date/party size changes
+    document.getElementById('reservation-date').addEventListener('change', checkAvailability);
+    document.querySelector('select[name="party_size"]').addEventListener('change', checkAvailability);
+
+    async function checkAvailability() {
+      const date = document.querySelector('input[name="date"]').value;
+      const partySize = document.querySelector('select[name="party_size"]').value;
+
+      if (!date || !partySize) return;
+
+      try {
+        showLoadingSpinner();
+        const slots = await api.getAvailableSlots(date, partySize);
+        hideLoadingSpinner();
+
+        const selectElement = document.getElementById('availability-select');
+        selectElement.innerHTML = '<option value="">Select a time</option>';
+
+        if (slots.available_slots && slots.available_slots.length > 0) {
+          slots.available_slots.forEach(slot => {
+            const option = document.createElement('option');
+            option.value = slot.time;
+            option.textContent = `${formatTime(slot.time)} (${slot.available_seats} available)`;
+            selectElement.appendChild(option);
+          });
+        } else {
+          selectElement.innerHTML = '<option value="">No availability for this date</option>';
+        }
+      } catch (error) {
+        hideLoadingSpinner();
+        showNotification('Failed to check availability', 'error');
+      }
+    }
+
+    document.getElementById('reservation-form').addEventListener('submit', async (e) => {
+      e.preventDefault();
+      showLoadingSpinner();
+
+      try {
+        const formData = new FormData(e.target);
+        const reservationData = {
+          name: formData.get('name'),
+          email: formData.get('email'),
+          date: formData.get('date'),
+          party_size: parseInt(formData.get('party_size')),
+          time: formData.get('time'),
+          special_requests: formData.get('special_requests') || '',
+        };
+
+        const result = await api.createReservation(reservationData);
+        hideLoadingSpinner();
+
+        showNotification('Reservation confirmed! Check your email for details.', 'success');
+        document.getElementById('reservation-form').reset();
+
+        setTimeout(() => {
+          window.location.href = 'index.html';
+        }, 2000);
+      } catch (error) {
+        hideLoadingSpinner();
+        showNotification(error.message || 'Failed to create reservation', 'error');
+      }
+    });
+  </script>
+</body>
+</html>

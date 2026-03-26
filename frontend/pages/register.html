@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html class="light" lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <title>Dhurandhar Hotel | Create Account</title>
+  <link href="https://fonts.googleapis.com" rel="preconnect"/>
+  <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,300;0,400;0,700;1,300;1,400&amp;family=Manrope:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "on-secondary-container": "#794e2e", "primary-container": "#2d4b37", "primary-fixed-dim": "#adcfb4",
+            "on-primary-fixed-variant": "#2f4d39", "tertiary-fixed-dim": "#d7c3b0", "surface-bright": "#fbf9f4",
+            "tertiary": "#382c1f", "outline-variant": "#c2c8c0", "on-tertiary-fixed-variant": "#524436",
+            "on-error": "#ffffff", "primary": "#163422", "on-surface": "#1b1c19", "on-primary-container": "#99baa1",
+            "secondary-container": "#fdc39a", "surface-tint": "#466550", "on-primary": "#ffffff",
+            "on-surface-variant": "#424843", "surface-container-lowest": "#ffffff", "inverse-on-surface": "#f2f1ec",
+            "on-tertiary": "#ffffff", "surface-container-low": "#f5f3ee", "on-tertiary-fixed": "#241a0e",
+            "tertiary-fixed": "#f4dfcb", "secondary-fixed": "#ffdcc5", "tertiary-container": "#504234",
+            "error": "#ba1a1a", "on-secondary-fixed": "#301400", "surface-variant": "#e4e2dd",
+            "inverse-primary": "#adcfb4", "surface-container-high": "#eae8e3", "error-container": "#ffdad6",
+            "background": "#fbf9f4", "surface": "#fbf9f4", "on-error-container": "#93000a", "primary-fixed": "#c8ebd0",
+            "outline": "#727972", "inverse-surface": "#30312e", "surface-container": "#f0eee9",
+            "surface-container-highest": "#e4e2dd", "on-secondary-fixed-variant": "#653d1e", "surface-dim": "#dbdad5",
+            "on-primary-fixed": "#022110", "on-background": "#1b1c19", "on-tertiary-container": "#c2af9c",
+            "secondary-fixed-dim": "#f4bb92", "on-secondary": "#ffffff", "secondary": "#805533"
+          },
+          fontFamily: {
+            "headline": ["Noto Serif"],
+            "body": ["Manrope"],
+            "label": ["Manrope"]
+          },
+          borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+        },
+      },
+    }
+  </script>
+  <style>
+    .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24; }
+    body { min-height: max(884px, 100dvh); }
+  </style>
+</head>
+<body class="bg-surface text-on-surface min-h-screen flex flex-col">
+  <header class="fixed top-0 w-full z-50 bg-[#fbf9f4]/95 backdrop-blur-md border-b border-outline/10">
+    <div class="flex justify-between items-center px-6 md:px-12 py-5 max-w-full mx-auto">
+      <!-- Logo -->
+      <div class="flex-shrink-0">
+        <a href="index.html" class="text-xl md:text-2xl font-serif italic text-primary font-semibold">Dhurandhar Hotel</a>
+      </div>
+      
+      <!-- Right: Link & Mobile Menu -->
+      <div class="flex items-center gap-4">
+        <a class="hidden md:inline text-on-surface-variant hover:text-primary font-label text-xs tracking-widest uppercase transition-colors" href="login.html">Have an account? Log in</a>
+        
+        <!-- Mobile Menu Toggle -->
+        <button id="mobile-menu-btn" class="md:hidden text-primary p-2 hover:bg-primary/10 rounded-lg transition-colors">
+          <span class="material-symbols-outlined text-2xl">menu</span>
+        </button>
+      </div>
+    </div>
+    
+    <!-- Mobile Navigation Menu -->
+    <nav id="mobile-nav" class="hidden md:hidden bg-surface-container-low border-t border-outline/10">
+      <div class="px-6 py-4 space-y-3">
+        <a class="block text-on-surface-variant font-sans text-sm tracking-widest uppercase hover:text-primary transition-colors py-2" href="index.html">Back to Home</a>
+        <a class="block text-on-surface-variant font-sans text-sm tracking-widest uppercase hover:text-primary transition-colors py-2" href="login.html">Have an account? Log in</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="flex-grow flex items-center justify-center pt-24 pb-12 px-6">
+    <div class="max-w-6xl w-full grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+      <!-- Left Side: Editorial -->
+      <div class="hidden md:block space-y-8 pr-12">
+        <div class="relative">
+          <img alt="Elegant dining" class="rounded-lg w-full h-[600px] object-cover shadow-2xl" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDtIKrODK-8p1tAsYGoShDRork8NU_8dj0pC017gilepDdhUAWninp6B7IkMcgb82J0I_uCEKYFKLDkHTvgM84ek26c8oTbMLLiZz4zFk-t8FLdiU4qZUJxmMjSZqyyEj2iv7PlSw2z7QzTge1UDpywjWJGyHKBkjQ41WXw-Dh1NpgOzhgSQCRVvhLbPhb-Q9fDkjZMN4E1xcgFbmx7StRRh5dHZR2aGkt13Nuh2gSAkmiCmeBdI8GeznwHtot9A3zP-RyMtXyV-Ao"/>
+          <div class="absolute -bottom-6 -right-6 bg-primary-container p-8 rounded-lg shadow-lg max-w-xs">
+            <p class="font-headline text-on-primary-container text-xl italic leading-relaxed">
+              "Gastronomy is the art of using food to create happiness."
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right Side: Form -->
+      <div class="w-full max-w-md mx-auto space-y-10">
+        <div class="space-y-4 text-center md:text-left">
+          <h1 class="font-headline text-5xl font-light tracking-tight text-primary">Begin Your Journey</h1>
+          <p class="text-on-surface-variant font-body leading-relaxed">
+            Join an exclusive circle of culinary enthusiasts and seasonal epicureans.
+          </p>
+        </div>
+
+        <form id="register-form" class="space-y-6">
+          <div class="grid grid-cols-1 gap-6">
+            <!-- First Name -->
+            <div class="space-y-2">
+              <label class="font-label text-xs uppercase tracking-widest text-on-surface-variant px-1">First Name</label>
+              <input class="w-full bg-surface-container-low border-none focus:ring-0 py-4 px-5 text-on-surface placeholder-outline/50 font-body rounded-lg" name="first_name" placeholder="John" type="text" required/>
+            </div>
+
+            <!-- Last Name -->
+            <div class="space-y-2">
+              <label class="font-label text-xs uppercase tracking-widest text-on-surface-variant px-1">Last Name</label>
+              <input class="w-full bg-surface-container-low border-none focus:ring-0 py-4 px-5 text-on-surface placeholder-outline/50 font-body rounded-lg" name="last_name" placeholder="Smith" type="text" required/>
+            </div>
+
+            <!-- Username -->
+            <div class="space-y-2">
+              <label class="font-label text-xs uppercase tracking-widest text-on-surface-variant px-1">Username</label>
+              <input class="w-full bg-surface-container-low border-none focus:ring-0 py-4 px-5 text-on-surface placeholder-outline/50 font-body rounded-lg" name="username" placeholder="john_smith" type="text" required/>
+              <p class="text-xs text-on-surface-variant mt-1">3-20 characters, letters and numbers only</p>
+            </div>
+
+            <!-- Email -->
+            <div class="space-y-2">
+              <label class="font-label text-xs uppercase tracking-widest text-on-surface-variant px-1">Email Address</label>
+              <input class="w-full bg-surface-container-low border-none focus:ring-0 py-4 px-5 text-on-surface placeholder-outline/50 font-body rounded-lg" name="email" placeholder="you@example.com" type="email" required/>
+            </div>
+
+            <!-- Password -->
+            <div class="space-y-2">
+              <label class="font-label text-xs uppercase tracking-widest text-on-surface-variant px-1">Password</label>
+              <input class="w-full bg-surface-container-low border-none focus:ring-0 py-4 px-5 text-on-surface placeholder-outline/50 font-body rounded-lg" name="password" placeholder="••••••••" type="password" required/>
+              <p class="text-xs text-on-surface-variant mt-1">At least 8 characters, with uppercase, numbers and special characters</p>
+            </div>
+
+            <!-- Confirm Password -->
+            <div class="space-y-2">
+              <label class="font-label text-xs uppercase tracking-widest text-on-surface-variant px-1">Confirm Password</label>
+              <input class="w-full bg-surface-container-low border-none focus:ring-0 py-4 px-5 text-on-surface placeholder-outline/50 font-body rounded-lg" name="password2" placeholder="••••••••" type="password" required/>
+            </div>
+          </div>
+
+          <button class="w-full bg-primary text-on-primary py-5 rounded-lg font-label uppercase tracking-[0.2em] text-sm hover:opacity-90 active:scale-95 transition-all" type="submit">
+            Create Account
+          </button>
+        </form>
+
+        <div class="pt-4 text-center">
+          <p class="font-body text-on-surface-variant text-sm">
+            Already part of our table? 
+            <a class="text-primary font-semibold hover:underline decoration-1 underline-offset-4 ml-1 transition-all" href="login.html">Login</a>
+          </p>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="w-full border-t-0 bg-[#f5f3ee]">
+    <div class="flex flex-col md:flex-row justify-between items-center px-12 py-16 w-full max-w-7xl mx-auto">
+      <div class="text-xl font-serif text-[#163422] mb-8 md:mb-0">Dhurandhar Hotel</div>
+      <nav class="flex flex-wrap justify-center gap-8 mb-8 md:mb-0">
+        <a class="text-[#424843] font-label text-xs uppercase tracking-widest hover:underline" href="/">Home</a>
+        <a class="text-[#424843] font-label text-xs uppercase tracking-widest hover:underline" href="menu.html">Menu</a>
+        <a class="text-[#424843] font-label text-xs uppercase tracking-widest hover:underline" href="reservations.html">Reservations</a>
+        <a class="text-[#424843] font-label text-xs uppercase tracking-widest hover:underline" href="contact.html">Contact</a>
+      </nav>
+      <p class="text-[#424843] font-label text-[10px] uppercase tracking-widest">
+        © 2024 Dhurandhar Hotel. All rights reserved.
+      </p>
+    </div>
+  </footer>
+
+  <script src="../assets/js/api.js"></script>
+  <script src="../assets/js/utils.js"></script>
+  <script>
+    redirectIfAuthenticated();
+
+    document.getElementById('register-form').addEventListener('submit', async (e) => {
+      e.preventDefault();
+      showLoadingSpinner();
+
+      try {
+        // Get form values
+        const first_name = document.querySelector('input[name="first_name"]').value.trim();
+        const last_name = document.querySelector('input[name="last_name"]').value.trim();
+        const username = document.querySelector('input[name="username"]').value.trim();
+        const email = document.querySelector('input[name="email"]').value.trim();
+        const password = document.querySelector('input[name="password"]').value;
+        const password2 = document.querySelector('input[name="password2"]').value;
+
+        // Validate required fields
+        if (!first_name || !last_name || !username || !email || !password || !password2) {
+          showNotification('All fields are required', 'error');
+          hideLoadingSpinner();
+          return;
+        }
+
+        // Validate email format
+        if (!validateEmail(email)) {
+          showNotification('Please enter a valid email address', 'error');
+          hideLoadingSpinner();
+          return;
+        }
+
+        // Validate passwords match
+        if (password !== password2) {
+          showNotification('Passwords do not match', 'error');
+          hideLoadingSpinner();
+          return;
+        }
+
+        // Validate password length
+        if (password.length < 8) {
+          showNotification('Password must be at least 8 characters long', 'error');
+          hideLoadingSpinner();
+          return;
+        }
+
+        // Validate username format
+        if (username.length < 3 || username.length > 20) {
+          showNotification('Username must be 3-20 characters', 'error');
+          hideLoadingSpinner();
+          return;
+        }
+
+        if (!/^[a-zA-Z0-9_]+$/.test(username)) {
+          showNotification('Username can only contain letters, numbers, and underscores', 'error');
+          hideLoadingSpinner();
+          return;
+        }
+
+        // Prepare registration data
+        const userData = {
+          first_name: first_name,
+          last_name: last_name,
+          username: username,
+          email: email,
+          password: password,
+          password2: password2
+        };
+
+        console.log('[Register] Sending registration data:', { ...userData, password: '***', password2: '***' });
+
+        const response = await api.register(userData);
+        
+        console.log('[Register] Registration successful:', response);
+        showNotification('Account created! Redirecting to login...', 'success');
+
+        setTimeout(() => {
+          window.location.href = 'login.html';
+        }, 1500);
+      } catch (error) {
+        console.error('[Register] Registration error:', error);
+        const errorMessage = error.message || 'Registration failed';
+        showNotification(errorMessage, 'error');
+      } finally {
+        hideLoadingSpinner();
+      }
+    });
+  </script>
+</body>
+</html>
